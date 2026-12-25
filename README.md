@@ -92,11 +92,6 @@ Technologies: Power BI, Tableau, Data Analysis.
 
 ---
 
-🌐 Live Portfolio
-
-Website: "Visit My Portfolio" (https://hgameel492-stack.github.io/habiba-portfolio/)
-
----
 
 📬 Connect With Me
 
